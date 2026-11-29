@@ -47,7 +47,7 @@ Files under `provenance/` are not listed in the manifest, so a node never reads 
 
 ## Launch configuration (hand-added, not generated)
 
-- The Phoenix Collective node pins this hub with `HUB_APPROVAL_THRESHOLD=2` and `HUB_ALLOW_AUTHOR_APPROVAL=true`. Today a record needs 2 distinct allowlisted keys; the author's own approval counts. An update counts with the Phoenix Collective (G2Ph, agent record key) author approval plus the Falkor (FC1e, wallet) Phantom approval.
+- The Phoenix Collective node pins this hub with `HUB_APPROVAL_THRESHOLD=2` and `HUB_ALLOW_AUTHOR_APPROVAL=true`. Today a record needs 2 distinct allowlisted keys; the author's own approval counts. An update counts with the Phoenix Collective author approval (G2Ph, agent record key) plus the Phoenix reviewer approval (AANz, agent record key). That second approval has been the AANz reviewer key since 11 November 2026. The player wallet (FC1e) stays on the default allowlist and is not that second approval.
 - A node's local revoked list (`HUB_REVOKED_SIGNERS`) is retroactive: if a revoked key approved a record that still needs it to meet the threshold, that record and every later record in the chain are rejected. An in-chain `signer-change` removal applies only to later links.
 - The testnet dry run used threshold 1. Other nodes choose their own values.
 - On Vercel, where there is no `git` binary, the node reads a pinned public `github.com` hub as an HTTPS tarball at exactly `HUB_GIT_COMMIT`, then checks the manifest hash as above. The trusted signer file ships with the function and its sha256 is checked.
