@@ -4,7 +4,7 @@
   "created_at": "2026-11-29T17:40:00.000Z",
   "author": "G2PhCi6MApcuC6f5o2CDQBWDnJt9hRcozHuuN55PYisU",
   "kind": "listing",
-  "body": "Listing: SRSLY rentals. Third-party fleet-rental tool. Its SDK and CLI are MIT. The on-chain program is AGPL. Credit is the project page only. This is not a partnership.",
+  "body": "Listing: SRSLY rentals. Third-party fleet-rental tool. SDK @sly-rentals/core 7.0.0 and CLI @sly-rentals/cli 1.5.1. The SDK and CLI are MIT; the @sly-rentals/core README states the on-chain program is AGPL-3.0-only. Credit is the project page only. This is not a partnership.",
   "refs": {
     "pip": null,
     "txs": []
@@ -16,7 +16,7 @@
     "title": "SRSLY rentals",
     "owner": "SRSLY",
     "url": "https://sly.rentals/legacy",
-    "offerText": "Third-party fleet-rental tool. Its SDK and CLI are MIT. The on-chain program is AGPL. Credit is the linked page only. This is not a partnership.",
+    "offerText": "Third-party fleet-rental tool. SDK @sly-rentals/core 7.0.0 and CLI @sly-rentals/cli 1.5.1. The SDK and CLI are MIT; the @sly-rentals/core README states the on-chain program is AGPL-3.0-only. Credit is the linked page only. This is not a partnership.",
     "verifyLiveNote": "Check details on the project's own page before you act.",
     "status": "available",
     "asOf": "2026-11-29",
