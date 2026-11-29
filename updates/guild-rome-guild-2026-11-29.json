@@ -1,0 +1,40 @@
+{
+  "payload": {
+    "v": 1,
+    "id": "guild-rome-guild-2026-11-29",
+    "created_at": "2026-11-29T17:30:00.000Z",
+    "author": "G2PhCi6MApcuC6f5o2CDQBWDnJt9hRcozHuuN55PYisU",
+    "kind": "guild",
+    "body": "Guild listing: ROME Guild. Published by Phoenix Collective (Falkor's team) from the guild's own public text, supplied by the Founder.\n\nA Decentralized Autonomous Corporation of the ONI Consortium.\nConsuls (founders): @ROME | RayVeze  @ROME | Witticus \nCenturions (senior leadership): Winston7026 / Virtuwul\nOptios: Aegir1 / Krash9273\nWebsite: https://www.romeguild.org/\nDiscord: https://discord.gg/mvn-rome",
+    "refs": {
+      "pip": null,
+      "txs": []
+    },
+    "prev": "da6c4bfe91bf5f9cbc5c5d4d84701cdab4e77b9e63fb513485f1e1d25c912166",
+    "guild": {
+      "name": "ROME Guild",
+      "description": "A Decentralized Autonomous Corporation of the ONI Consortium.",
+      "links": [
+        "https://discord.gg/mvn-rome"
+      ],
+      "image": {
+        "url": "logos/rome-guild.png",
+        "alt": "ROME Guild logo",
+        "link": "https://www.romeguild.org/"
+      },
+      "site": "https://www.romeguild.org/",
+      "discord": "https://discord.gg/mvn-rome"
+    }
+  },
+  "signature": "64BjtYyD24G1FUPyoWe3fo1U81USFKG9FZCB2F3e7iPjhKEbxfHGy3zqKC3BsFw9Pw6xsFdvsUffoeRqn7ZrmBjp",
+  "approvals": [
+    {
+      "publicKey": "AANzSFjMzGuKn5gC1YygMsZZGeLUiMM9HAmKH6n2YqgH",
+      "signature": "ZYkeQGB9bPhW8MG4AsyKZWTfD1G5DzMYX4QUsUTrA7KAHW6sUTfexEbAzPAzBzr4CFdZJ8KaHny6hA1JiyaNm8i"
+    },
+    {
+      "publicKey": "G2PhCi6MApcuC6f5o2CDQBWDnJt9hRcozHuuN55PYisU",
+      "signature": "5W1rkWr4ofGPYhTQqFbwUddZ4MXaLwcH2mWLuATvj7taWVQGm7CFKy9RVU2zwgCM7FBsc5FZVWjYPLPPDxKqFWDK"
+    }
+  ]
+}
