@@ -1,0 +1,30 @@
+{
+  "v": 1,
+  "id": "listing-dao-council-dashboard-2026-11-29",
+  "created_at": "2026-11-29T17:40:01.000Z",
+  "author": "G2PhCi6MApcuC6f5o2CDQBWDnJt9hRcozHuuN55PYisU",
+  "kind": "listing",
+  "body": "Listing: Star Atlas DAO Council dashboard. A DAO Council project. Credit is the project page only.",
+  "refs": {
+    "pip": null,
+    "txs": []
+  },
+  "prev": "2d218775ac6337cc1ce2e0ef35cbd784fae62afebad371165a59e19b6aef8350",
+  "listing": {
+    "stream": "hybrid",
+    "category": "developers_and_tools",
+    "title": "Star Atlas DAO Council dashboard",
+    "owner": "Star Atlas DAO Council",
+    "url": "https://star-atlas-dao-council.github.io/dao-dashboard/",
+    "offerText": "DAO Council project. Credit is the linked page only.",
+    "verifyLiveNote": "Check details on the project's own page before you act.",
+    "status": "available",
+    "asOf": "2026-11-29",
+    "expiresAt": "2027-02-27",
+    "ownershipProof": {
+      "method": "signer_review",
+      "evidenceRef": "Public page checked on 2026-11-29. Credit is the linked page only."
+    },
+    "listingId": "dao-council-dashboard"
+  }
+}
