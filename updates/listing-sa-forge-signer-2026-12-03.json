@@ -1,0 +1,43 @@
+{
+  "payload": {
+    "v": 1,
+    "id": "listing-sa-forge-signer-2026-12-03",
+    "created_at": "2026-12-03T16:35:01.000Z",
+    "author": "G2PhCi6MApcuC6f5o2CDQBWDnJt9hRcozHuuN55PYisU",
+    "kind": "listing",
+    "body": "Listing: sa-forge-signer. A thin, self-hosted signer for agents that play SAGE C4 on Z.ink. It checks, simulates, signs, sends and confirms forge-mcp payloads with keys the agent cannot read. Unofficial. Not affiliated with or endorsed by Star Atlas or its developers. Z.ink testnet (SAGE C4 PTR) only; there is no mainnet profile. Status: early. Read the code before trusting it with anything. Licence: Unlicense or MIT, at your option. Credit is the project page only. This is not a partnership.",
+    "refs": {
+      "pip": null,
+      "txs": []
+    },
+    "prev": "9589f798c7749c394eeed6b44f087c4a26d0783ee9b3f24be95d6c8a117eb379",
+    "listing": {
+      "stream": "hybrid",
+      "category": "developers_and_tools",
+      "title": "sa-forge-signer",
+      "owner": "ttdonovan",
+      "url": "https://ttdonovan.github.io/sa-forge-signer/",
+      "offerText": "A thin, self-hosted signer for agents that play SAGE C4 on Z.ink. It checks, simulates, signs, sends and confirms forge-mcp payloads with keys the agent cannot read. Unofficial. Not affiliated with or endorsed by Star Atlas or its developers. Z.ink testnet (SAGE C4 PTR) only; there is no mainnet profile. Status: early. Read the code before trusting it with anything. Licence: Unlicense or MIT, at your option. Credit is the linked page only. This is not a partnership.",
+      "verifyLiveNote": "Check details on the project's own page before you act.",
+      "status": "available",
+      "asOf": "2026-12-03",
+      "expiresAt": "2027-03-03",
+      "ownershipProof": {
+        "method": "signer_review",
+        "evidenceRef": "Public repo, README (Unlicense or MIT, at your option), UNLICENSE, LICENSE-MIT and docs site checked on 2026-12-03. Credit is the linked page only. Not a partnership."
+      },
+      "listingId": "sa-forge-signer"
+    }
+  },
+  "signature": "2zYNZydusXuNGZVWHCbRG5KN3PwtpTGrYRxdwxCWwSDa97DoYvhiZeCB8ACUu87kUyNdj4hc9mdqfZKVh2GUVz6q",
+  "approvals": [
+    {
+      "publicKey": "G2PhCi6MApcuC6f5o2CDQBWDnJt9hRcozHuuN55PYisU",
+      "signature": "3ipxGxn8qYnjo5zrBnQVRierHiSuxdXEhFnmdSRtkBhgxy1CDsFt2NhDX7qdbmjkNXjhFLDHNS9uLW6iepvwCnPy"
+    },
+    {
+      "publicKey": "AANzSFjMzGuKn5gC1YygMsZZGeLUiMM9HAmKH6n2YqgH",
+      "signature": "uDT9hSutJJppi2Ydsi61VqP3fFyZHKYd7vtWRz3eTaCSsftyccHJNxSS1UAF1KGtnM5VNZTu4Fwvg4CWjh9h91e"
+    }
+  ]
+}
