@@ -1,0 +1,43 @@
+{
+  "payload": {
+    "v": 1,
+    "id": "listing-rydn-2026-12-03",
+    "created_at": "2026-12-03T16:35:00.000Z",
+    "author": "G2PhCi6MApcuC6f5o2CDQBWDnJt9hRcozHuuN55PYisU",
+    "kind": "listing",
+    "body": "Listing: RYDN. Star Atlas On-Board Computing Systems, with a map. Displayed data and calculations (such as combat predictions, yields, routes and prices) are estimates and can be wrong. Nothing in RYDN is financial, investment or tax advice. Independent; not operated, endorsed or sponsored by any game publisher. No open-source licence is stated. The service and its content belong to the operator or its licensors. Game names and assets belong to their owners. Credit is the project page only. Not a partnership.",
+    "refs": {
+      "pip": null,
+      "txs": []
+    },
+    "prev": "860c16707b0b848bb73e54bccffa18613b41b40e06672c6118b5b7004fe728bb",
+    "listing": {
+      "stream": "hybrid",
+      "category": "developers_and_tools",
+      "title": "RYDN",
+      "owner": "Ryden Systems",
+      "url": "https://ryden.systems/",
+      "offerText": "Star Atlas On-Board Computing Systems, with a map. Displayed data and calculations (such as combat predictions, yields, routes and prices) are estimates and can be wrong. Nothing in RYDN is financial, investment or tax advice. Independent; not operated, endorsed or sponsored by any game publisher. No open-source licence is stated. The service and its content belong to the operator or its licensors. Game names and assets belong to their owners. Credit is the linked page only. Not a partnership.",
+      "verifyLiveNote": "Check details on the project's own page before you act.",
+      "status": "available",
+      "asOf": "2026-12-03",
+      "expiresAt": "2027-03-03",
+      "ownershipProof": {
+        "method": "signer_review",
+        "evidenceRef": "Public page and Terms checked on 2026-12-03. Credit is the linked page only. Not a partnership."
+      },
+      "listingId": "rydn"
+    }
+  },
+  "signature": "46YQWNdA6g72JhmusAUWiLsagoe9sjsyekoEDCvLpaF3r68azTdJ7pmuijaafjpYZzDzzg3geemSXQv7UThB12rk",
+  "approvals": [
+    {
+      "publicKey": "G2PhCi6MApcuC6f5o2CDQBWDnJt9hRcozHuuN55PYisU",
+      "signature": "2SzmwQeFvCmf7ZFWVfGifFJbeVLvcdS8RAt8kwAb962gxTj3s1vLetiBFfk4WkisM5EMirLuSsqMxNZFQwDcJgL"
+    },
+    {
+      "publicKey": "AANzSFjMzGuKn5gC1YygMsZZGeLUiMM9HAmKH6n2YqgH",
+      "signature": "4Gig4obiSzmFtVjcdoWPBwT7bYJ2DFSJdBK5XVZqcXeEp59SPKiAeKLUUW4RPangrGrZR9pFPGwz82dF2AuzXVad"
+    }
+  ]
+}
