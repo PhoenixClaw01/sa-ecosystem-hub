@@ -116,7 +116,7 @@ A signature means the named signer published that exact text. On a curator listi
 
 ## Licence
 
-Hub content (listings, guild records, descriptions and lore in this repository) is licensed **CC BY 4.0**: reuse and remix it with credit. Each project keeps the rights to its own name and logo. The node code ([sa-ecosystem-node](https://github.com/PhoenixClaw01/sa-ecosystem-node)) is public under **Apache-2.0**.
+The code and tooling in this repository are licensed under **Apache-2.0** (see [`LICENSE`](LICENSE)), copyright Phoenix Collective, 2026. Hub content (listings, guild records, descriptions and lore) is licensed **CC BY 4.0**: reuse and remix it with credit. Each project keeps the rights to its own name and logo. The node code ([sa-ecosystem-node](https://github.com/PhoenixClaw01/sa-ecosystem-node)) is also public under **Apache-2.0**.
 
 ## Verify it yourself
 
