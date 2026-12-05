@@ -117,7 +117,7 @@ The key file must hold no funds and must stay outside every repository. Publish 
 
 ## Licence
 
-Content you contribute to this hub is published under **CC BY 4.0**. Code goes to the node, which is public under **Apache-2.0**.
+Submissions to this hub are offered under **CC BY 4.0** (see [`LICENSE`](LICENSE)). That covers hub content (`updates/`, `proposals/`, `provenance/`, descriptions and lore, and `hub-manifest.json`). Project names and files under `logos/` stay with their owners and are not licensed here. There is no code in this repository; code lives in [sa-ecosystem-node](https://github.com/PhoenixClaw01/sa-ecosystem-node), which is public under Apache-2.0.
 
 ## Code changes
 
