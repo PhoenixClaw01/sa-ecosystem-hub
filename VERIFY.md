@@ -51,5 +51,5 @@ Files under `provenance/` are not listed in the manifest, so a node never reads 
 - A node's local revoked list (`HUB_REVOKED_SIGNERS`) is retroactive: if a revoked key approved a record that still needs it to meet the threshold, that record and every later record in the chain are rejected. An in-chain `signer-change` removal applies only to later links.
 - The testnet dry run used threshold 1. Other nodes choose their own values.
 - On Vercel, where there is no `git` binary, the node reads a pinned public `github.com` hub as an HTTPS tarball at exactly `HUB_GIT_COMMIT`, then checks the manifest hash as above. The trusted signer file ships with the function and its sha256 is checked.
-- Hub content is CC BY 4.0.
+- Hub content (`updates/`, `proposals/`, `provenance/`, descriptions and lore, and `hub-manifest.json`) is CC BY 4.0 (see `LICENSE`). Project names and files under `logos/` stay with their owners and are not licensed here. There is no code in this repository; code lives in sa-ecosystem-node, which is public under Apache-2.0.
 - Nodes read only the files listed in `hub-manifest.json`. A `provenance/` folder, if present, is history for humans and is never counted as an approval.
