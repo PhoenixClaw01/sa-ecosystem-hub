@@ -35,7 +35,7 @@ For a guild, copy `proposals/TEMPLATE.guild.pending.json` instead and check it a
 
 ## Claim your listing (self-claim)
 
-Already listed by us from your public links? Or a player who wants your own player listing? Claim it with your wallet: the claim path uses a wallet signature (no claims exist yet). A claim path for guilds and businesses that uses an agent record key instead of a wallet is proposed, not built. Plain-English version: `INVITE-QUICKSTART` (shared with invites). Full spec: `docs/claim-and-verify.md` in the node repository.
+Already listed by us from your public links? Or a player who wants your own player listing? Claim it with your wallet: the claim path uses a wallet signature (no claims exist yet). A claim path for guilds and businesses that uses an agent record key instead of a wallet is proposed, not built. You can sign the exact claim message in your wallet (Phantom or any wallet that offers `signMessage`) without running the script; the bytes are in [The exact message your wallet signs](#the-exact-message-your-wallet-signs). Plain-English version: `INVITE-QUICKSTART` (shared with invites). Full spec: `docs/claim-and-verify.md` in the node repository.
 
 1. **Build the claim** (in a built clone of sa-ecosystem-node). The hub id is `https://github.com/phoenixclaw01/sa-ecosystem-hub`.
 
@@ -49,7 +49,7 @@ Already listed by us from your public links? Or a player who wants your own play
    ```
 
    Optional notes for the curator: `--x-handle <h> --x-proof https://x.com/<h>/status/<id>`, `--discord-note "<note>" --discord-invite https://discord.gg/<code>`, and `--show-handles` if you want your handle shown on `claim_status`.
-2. **Sign** the `message.utf8` text with your wallet's sign-message (Phantom or similar). Do not sign a transaction.
+2. **Sign** the `message.utf8` text with your wallet's sign-message (Phantom or similar). Do not sign a transaction. If you would rather not run the script, sign the exact message under [The exact message your wallet signs](#the-exact-message-your-wallet-signs), after you substitute your values.
 3. **Attach** the signature (no key is read): `npm run hub-claim -- attach --payload claim.json --public-key <your address> --signature <sig> --out claim.signed.json`.
 4. **Check it** locally: `npm run hub-claim -- verify --file claim.signed.json --hub https://github.com/phoenixclaw01/sa-ecosystem-hub`.
 5. **Send it** by pull request into `proposals/`, or attach it to an issue. A hub editor records it with `hub-add-update --payload`.
@@ -63,6 +63,39 @@ Then publish your own updates for that identity only (logo, links, site, Discord
 **Discord and X verification** are optional and per operator. A node shows them as `verified` only if it trusts the verifier (`HUB_TRUSTED_VERIFIERS`); otherwise they read `self-attested, unverified`. Attestations live in the hub, so they carry over to every node that trusts the same verifier.
 
 **Fix-or-remove.** If your listing is flagged (dead invite, missing description, wording outside the rules), fix it through a claim, or it is removed with a signed `withdrawn` update. Ask for removal any time and it is done, no questions asked.
+
+### The exact message your wallet signs
+
+This is the same message `hub-claim` prints as `message.utf8`, taken from `src/hub/update.ts` in [sa-ecosystem-node](https://github.com/PhoenixClaw01/sa-ecosystem-node) (`HUB_UPDATE_DOMAIN` plus `canonicalHubPayload`). It is not a new format. Sign these exact UTF-8 bytes with your wallet's `signMessage`. It is not a transaction and it moves no funds.
+
+The message is the domain line, one newline, then the canonical JSON of the whole hub-update payload. There is no space after the colon in the domain line, no extra newline after the JSON, and `signature` is not inside the JSON:
+
+```text
+sa-ecosystem-node:hub-update:v1
+<canonical JSON of the payload>
+```
+
+Canonical JSON has no whitespace, and object keys are sorted lexicographically. The payload is a usual hub update with `kind` set to `claim`. Required fields are `v` (the number 1), `id`, `created_at` (UTC with milliseconds, such as `2027-06-01T00:00:00.000Z`), `author` (your wallet, which must equal `claim.wallet`), `kind`, `body` (a short plain note), `refs` (`pip` and `txs`), `prev`, and the `claim` object. `prev` is the sha256 hex of the previous payload's canonical JSON — the current tip of this hub. This store already has updates, so `prev` is not `null`. Because `prev` and `created_at` are inside the signed bytes, fill them from the tip at the moment you sign.
+
+The `claim` object includes `action` (`claim`), `wallet`, `hubId`, `nonce`, `expiresAt`, `subject` (`player`, `guild`, or `business`), and `identity`. For this hub, `hubId` is the normalized URL `https://github.com/phoenixclaw01/sa-ecosystem-hub` (lowercase, `https` only, no trailing slash and no `.git`). A business or player identity is `{"listingId":"<LISTING_ID>","type":"listing"}`. A guild identity is `{"name":"<GUILD_NAME>","type":"guild"}`. A player claim also includes `playerProfile`. Optional curator notes (`x`, `discord`, `showHandles`) are included only when present, and unknown fields are rejected.
+
+Worked example, a business claim. Replace every `<PLACEHOLDER>` first, then sign the resulting bytes. Do not sign the placeholders.
+
+```text
+sa-ecosystem-node:hub-update:v1
+{"author":"<CLAIMANT_WALLET>","body":"Claim for this listing.","claim":{"action":"claim","expiresAt":"<EXPIRES_AT>","hubId":"https://github.com/phoenixclaw01/sa-ecosystem-hub","identity":{"listingId":"<LISTING_ID>","type":"listing"},"nonce":"<NONCE>","subject":"business","wallet":"<CLAIMANT_WALLET>"},"created_at":"<CREATED_AT>","id":"claim-<NONCE>","kind":"claim","prev":"<HUB_TIP_SHA256>","refs":{"pip":null,"txs":[]},"v":1}
+```
+
+A guild claim uses `"subject":"guild"` and `"identity":{"name":"<GUILD_NAME>","type":"guild"}`. A player claim uses `"subject":"player"`, a listing identity, and a `"playerProfile"` field, which sorts between `nonce` and `subject`.
+
+You can still use `npm run hub-claim -- build ...` if you want the node to assemble those bytes and print `message.utf8` and `message.hex`. To attach a signature you already made in your wallet:
+
+```bash
+npm run hub-claim -- attach --payload claim.json --public-key <your address> --signature <sig> --out claim.signed.json
+npm run hub-claim -- verify --file claim.signed.json --hub https://github.com/phoenixclaw01/sa-ecosystem-hub
+```
+
+The signature is the 64-byte ed25519 result, accepted as base58, hex, or base64, and stored as base58. Verification rebuilds the same domain line plus canonical JSON, checks the detached signature against `author`, and requires `author` to equal `claim.wallet` and `claim.hubId` to match this hub. A later editor commits the signed file; they cannot change the signed bytes. A guild or business claim becomes active when curators add approval signatures up to the node's threshold. Those curators sign a different message (`sa-ecosystem-node:hub-approval:v1`, one newline, and the 64-character sha256 of the same canonical JSON). Your claim signature is not that approval.
 
 Do not add files to `updates/` and do not edit `hub-manifest.json` yourself. A signer does that.
 
