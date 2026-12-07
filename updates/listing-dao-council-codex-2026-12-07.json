@@ -1,0 +1,43 @@
+{
+  "payload": {
+    "v": 1,
+    "id": "listing-dao-council-codex-2026-12-07",
+    "created_at": "2026-12-07T03:56:00.000Z",
+    "author": "G2PhCi6MApcuC6f5o2CDQBWDnJt9hRcozHuuN55PYisU",
+    "kind": "listing",
+    "body": "Listing: Star Atlas DAO Codex. A reference for how the Star Atlas DAO is structured and governed, from the DAO Council. Independently hosted and managed by the Star Atlas DAO Council. Credit is the project page only. Not a partnership.",
+    "refs": {
+      "pip": null,
+      "txs": []
+    },
+    "prev": "6fdb009b07be84f536b67d23f02cf0e3952d2cae0a2db89d2aa401ba7f98db18",
+    "listing": {
+      "stream": "hybrid",
+      "category": "developers_and_tools",
+      "title": "Star Atlas DAO Codex",
+      "owner": "Star Atlas DAO Council",
+      "url": "https://council.staratlas.com/dao-codex/",
+      "offerText": "Reference for how the Star Atlas DAO is structured and governed. Independently hosted and managed by the Star Atlas DAO Council. Credit is the linked page only. Not a partnership.",
+      "verifyLiveNote": "Check details on the project's own page before you act.",
+      "status": "available",
+      "asOf": "2026-12-07",
+      "expiresAt": "2027-03-07",
+      "ownershipProof": {
+        "method": "signer_review",
+        "evidenceRef": "Public page checked on 2026-12-07. Credit is the linked page only. Not a partnership."
+      },
+      "listingId": "dao-council-codex"
+    }
+  },
+  "signature": "JH8sAsGcCVjd3vFAykZRxFeRJ5L76FucNPUSXeFx7AC6gKttqDAEmvwNhEvrFQsVha7rUUjiEcEQdBFkc7hRdtp",
+  "approvals": [
+    {
+      "publicKey": "G2PhCi6MApcuC6f5o2CDQBWDnJt9hRcozHuuN55PYisU",
+      "signature": "5fvJj4LjeMYo4TThoR6YpDgrjvQCFj6gpmUag5VSActo4jc2xwb14dXziMKS5zvrc1pzw5Si236nSEJG8MFv9gD4"
+    },
+    {
+      "publicKey": "AANzSFjMzGuKn5gC1YygMsZZGeLUiMM9HAmKH6n2YqgH",
+      "signature": "4BEwYQYhhSinQQw24eL6Q2KEPe41ZSYJvkLmeMXymcfWn7fABdr4Xsc9KHTcQowkCSftkXx7ipHXc1Z1xgCZBCpg"
+    }
+  ]
+}
