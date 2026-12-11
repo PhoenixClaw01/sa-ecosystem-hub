@@ -4,7 +4,7 @@
   "created_at": "2026-12-11T13:30:01.000Z",
   "author": "G2PhCi6MApcuC6f5o2CDQBWDnJt9hRcozHuuN55PYisU",
   "kind": "listing",
-  "body": "Listing: Building XP Settle. Windows desktop app that previews (dry run) and can auto-settle Building XP on Star Atlas C4 PTR Claim Stakes. Version 0.4.4. C4 PTR only. Dry runs need only the public player profile. Warning: Auto Settle asks you to paste a Solana secret key, stored encrypted for the local Windows account; use dry run only unless you accept that risk. No licence is stated. Credit is the project page only. Not a partnership.",
+  "body": "Listing: Building XP Settle. Windows desktop app that previews (dry run) and can auto-settle Building XP on Star Atlas C4 PTR Claim Stakes. Version 0.4.4. C4 PTR only. Dry runs need only the public player profile. Warning: Auto Settle asks you to paste a Solana secret key, stored encrypted for the local Windows account; use dry run only unless you fully trust the app with a key that controls that wallet. No licence is stated. Credit is the project page only. Not a partnership.",
   "refs": {
     "pip": null,
     "txs": []
@@ -16,8 +16,8 @@
     "title": "Building XP Settle",
     "owner": "aephiaviktor",
     "url": "https://github.com/aephiaviktor/building-xp-settle",
-    "offerText": "Windows desktop app that previews (dry run) and can auto-settle Building XP on Star Atlas C4 PTR Claim Stakes. Version 0.4.4. C4 PTR only. Dry runs need only the public player profile. Warning: Auto Settle asks you to paste a Solana secret key, stored encrypted for the local Windows account; use dry run only unless you accept that risk. No licence is stated. Credit is the linked page only. Not a partnership.",
-    "verifyLiveNote": "Check details on the project's own page before you act. Never share a secret key with anyone.",
+    "offerText": "Windows desktop app that previews (dry run) and can auto-settle Building XP on Star Atlas C4 PTR Claim Stakes. Version 0.4.4. C4 PTR only. Dry runs need only the public player profile. Warning: Auto Settle asks you to paste a Solana secret key, stored encrypted for the local Windows account; use dry run only unless you fully trust the app with a key that controls that wallet. No licence is stated. Credit is the linked page only. Not a partnership.",
+    "verifyLiveNote": "Check details on the project's own page before you act. A secret key controls the wallet; never share it, and dry run needs no key.",
     "status": "available",
     "asOf": "2026-12-11",
     "expiresAt": "2027-03-11",
