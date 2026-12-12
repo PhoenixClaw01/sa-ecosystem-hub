@@ -1,0 +1,35 @@
+{
+  "v": 1,
+  "id": "listing-onizuk4-2026-12-12",
+  "created_at": "2026-12-12T17:00:02.000Z",
+  "author": "G2PhCi6MApcuC6f5o2CDQBWDnJt9hRcozHuuN55PYisU",
+  "kind": "listing",
+  "body": "Listing update: Onizuk4. Adds the Pictorem gallery link. Published by Phoenix Collective (Falkor's team) from public links on the artist's own website and galiameta.carrd.co. Other links: Pictorem https://www.pictorem.com/gallery/ONIZUK4.EIKICHI · X https://x.com/OniZuK4Eikichi · YouTube https://www.youtube.com/@ONIZUK4INKICHI · TikTok https://www.tiktok.com/@onizuk4_eikichi · Instagram https://www.instagram.com/onizuk4_inkichi/",
+  "refs": {
+    "pip": null,
+    "txs": []
+  },
+  "prev": "d6f7849980d1633e22f737901c0e73d33c746abaeb648ee01cd687d9f1bedd50",
+  "listing": {
+    "stream": "hybrid",
+    "category": "creators",
+    "title": "Onizuk4",
+    "owner": "Onizuk4",
+    "url": "https://onizuk4staratlas.netlify.app/",
+    "offerText": "Metaverse photographer, Joni Award nominated video.",
+    "verifyLiveNote": "Check details on the project's own pages before you act.",
+    "status": "available",
+    "asOf": "2026-12-12",
+    "expiresAt": "2027-03-12",
+    "ownershipProof": {
+      "method": "signer_review",
+      "evidenceRef": "Curator listing: website onizuk4staratlas.netlify.app and Pictorem gallery ONIZUK4.EIKICHI, linked from that site and galiameta.carrd.co, checked on 2026-12-12. Not signed or endorsed by Onizuk4."
+    },
+    "image": {
+      "url": "logos/onizuk4.jpg",
+      "alt": "Onizuk4 logo",
+      "link": "https://onizuk4staratlas.netlify.app/"
+    },
+    "listingId": "onizuk4"
+  }
+}

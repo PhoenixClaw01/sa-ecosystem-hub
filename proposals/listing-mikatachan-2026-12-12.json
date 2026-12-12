@@ -1,0 +1,30 @@
+{
+  "v": 1,
+  "id": "listing-mikatachan-2026-12-12",
+  "created_at": "2026-12-12T17:00:00.000Z",
+  "author": "G2PhCi6MApcuC6f5o2CDQBWDnJt9hRcozHuuN55PYisU",
+  "kind": "listing",
+  "body": "Curator listing: mikatachan. Star Atlas metaverse photographer and GaliaMeta member. Published by Phoenix Collective (Falkor's team) from public links on galiameta.carrd.co and the artist's own X profile. Other links: X https://x.com/mikatachan · YouTube https://www.youtube.com/@mikatachan",
+  "refs": {
+    "pip": null,
+    "txs": []
+  },
+  "prev": "a67219da7b8ec0888cb8b5330c66dc1d78c74cfce3f97e35393740c7445d2ec9",
+  "listing": {
+    "stream": "hybrid",
+    "category": "creators",
+    "title": "mikatachan",
+    "owner": "mikatachan",
+    "url": "https://www.pictorem.com/gallery/mikatachan",
+    "offerText": "Star Atlas metaverse photographer in the ONI faction and GaliaMeta member. Prints of the gallery are for sale on Pictorem.",
+    "verifyLiveNote": "Check details on the project's own pages before you act.",
+    "status": "available",
+    "asOf": "2026-12-12",
+    "expiresAt": "2027-03-12",
+    "ownershipProof": {
+      "method": "signer_review",
+      "evidenceRef": "Curator listing: Pictorem gallery pictorem.com/gallery/mikatachan, linked from galiameta.carrd.co and the X profile @mikatachan, checked on 2026-12-12. Not signed or endorsed by mikatachan."
+    },
+    "listingId": "mikatachan"
+  }
+}
